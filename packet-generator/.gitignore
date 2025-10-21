@@ -5,6 +5,11 @@ node_modules/
 build/
 dist/
 
+# 루트의 컴파일된 파일들 제외
+/*.js
+/*.js.map
+/*.d.ts
+
 # Logs
 *.log
 npm-debug.log*
@@ -23,3 +28,4 @@ Thumbs.db
 # Temporary files
 *.tmp
 *.temp
+DELETED.txt
